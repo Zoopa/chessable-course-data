@@ -1,2 +1,8 @@
 # chessable-course-data
-Raw course data from the chessable API
+Data about courses and sales from the Chessable website
+
+## Course Infos
+Raw course data in JSON format
+
+## Sale Infos
+Lists of discounted courses on specific dates
